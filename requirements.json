@@ -1,0 +1,41 @@
+{
+  "project_name": "تطبيق حجز طيران و فنادق مع نظام دفع إلكتروني",
+  "project_type": "booking_system",
+  "color_palette": "emerald-600 and teal-500",
+  "modules": [
+    "airlines",
+    "hotels",
+    "bookings"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "airlines_list",
+    "hotels_list",
+    "bookings_list",
+    "booking_details"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "airlines_list",
+      "hotels_list"
+    ],
+    "user": [
+      "index",
+      "airlines_list",
+      "hotels_list",
+      "bookings_list",
+      "booking_details"
+    ],
+    "admin": [
+      "index",
+      "airlines_list",
+      "hotels_list",
+      "bookings_list",
+      "booking_details",
+      "admin_dashboard"
+    ]
+  }
+}
